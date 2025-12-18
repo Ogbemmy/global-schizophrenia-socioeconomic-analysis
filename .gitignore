@@ -1,0 +1,10 @@
+# Ignore data files
+data/
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+
+# OS files
+.DS_Store
